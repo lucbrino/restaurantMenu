@@ -1,0 +1,15 @@
+C:\Users\lbrin\menu_restaurante\bin\Debug\net7.0\menu_restaurante.exe
+C:\Users\lbrin\menu_restaurante\bin\Debug\net7.0\menu_restaurante.deps.json
+C:\Users\lbrin\menu_restaurante\bin\Debug\net7.0\menu_restaurante.runtimeconfig.json
+C:\Users\lbrin\menu_restaurante\bin\Debug\net7.0\menu_restaurante.dll
+C:\Users\lbrin\menu_restaurante\bin\Debug\net7.0\menu_restaurante.pdb
+C:\Users\lbrin\menu_restaurante\obj\Debug\net7.0\menu_restaurante.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lbrin\menu_restaurante\obj\Debug\net7.0\menu_restaurante.AssemblyInfoInputs.cache
+C:\Users\lbrin\menu_restaurante\obj\Debug\net7.0\menu_restaurante.AssemblyInfo.cs
+C:\Users\lbrin\menu_restaurante\obj\Debug\net7.0\menu_restaurante.csproj.CoreCompileInputs.cache
+C:\Users\lbrin\menu_restaurante\obj\Debug\net7.0\menu_restaurante.dll
+C:\Users\lbrin\menu_restaurante\obj\Debug\net7.0\refint\menu_restaurante.dll
+C:\Users\lbrin\menu_restaurante\obj\Debug\net7.0\menu_restaurante.pdb
+C:\Users\lbrin\menu_restaurante\obj\Debug\net7.0\menu_restaurante.genruntimeconfig.cache
+C:\Users\lbrin\menu_restaurante\obj\Debug\net7.0\ref\menu_restaurante.dll
+C:\Users\lbrin\menu_restaurante\obj\Debug\net7.0\menu_restaurante.csproj.AssemblyReference.cache
